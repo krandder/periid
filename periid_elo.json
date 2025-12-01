@@ -1,0 +1,324 @@
+{
+  "periid_net_g200.pt": {
+    "rating": -1169.487904637448,
+    "games": 6204,
+    "wins": 1606,
+    "losses": 2836,
+    "draws": 1617
+  },
+  "periid_net_g400.pt": {
+    "rating": -511.55121306902896,
+    "games": 644,
+    "wins": 287,
+    "losses": 214,
+    "draws": 0
+  },
+  "periid_net_g600.pt": {
+    "rating": 1221.4081150829625,
+    "games": 245,
+    "wins": 22,
+    "losses": 58,
+    "draws": 3
+  },
+  "periid_net_g800.pt": {
+    "rating": 1240.0697697205715,
+    "games": 222,
+    "wins": 16,
+    "losses": 61,
+    "draws": 4
+  },
+  "periid_net_g1000.pt": {
+    "rating": -385.1351969713247,
+    "games": 3551,
+    "wins": 1775,
+    "losses": 1039,
+    "draws": 597
+  },
+  "periid_net_g1200.pt": {
+    "rating": 1167.6262992350414,
+    "games": 163,
+    "wins": 46,
+    "losses": 55,
+    "draws": 11
+  },
+  "periid_net_g1400.pt": {
+    "rating": 1271.63922618158,
+    "games": 158,
+    "wins": 56,
+    "losses": 58,
+    "draws": 11
+  },
+  "periid_net_g1600.pt": {
+    "rating": 1396.2368273570403,
+    "games": 122,
+    "wins": 54,
+    "losses": 40,
+    "draws": 3
+  },
+  "periid_net_g1800.pt": {
+    "rating": 1389.3808037667816,
+    "games": 148,
+    "wins": 84,
+    "losses": 57,
+    "draws": 7
+  },
+  "periid_net_g2000.pt": {
+    "rating": 1249.877808152017,
+    "games": 500,
+    "wins": 248,
+    "losses": 230,
+    "draws": 22
+  },
+  "periid_net_g2200.pt": {
+    "rating": 1610.7413091635387,
+    "games": 64,
+    "wins": 42,
+    "losses": 19,
+    "draws": 3
+  },
+  "periid_net_g2400.pt": {
+    "rating": 1541.3034882552624,
+    "games": 109,
+    "wins": 57,
+    "losses": 43,
+    "draws": 9
+  },
+  "periid_net_g2600.pt": {
+    "rating": 1514.8323870718614,
+    "games": 66,
+    "wins": 37,
+    "losses": 24,
+    "draws": 5
+  },
+  "periid_net_g2800.pt": {
+    "rating": 1594.9771912486171,
+    "games": 57,
+    "wins": 38,
+    "losses": 16,
+    "draws": 3
+  },
+  "periid_net_g3000.pt": {
+    "rating": -396.7881499837049,
+    "games": 1179,
+    "wins": 459,
+    "losses": 684,
+    "draws": 36
+  },
+  "periid_net_g3200.pt": {
+    "rating": 1745.3568982178672,
+    "games": 45,
+    "wins": 37,
+    "losses": 6,
+    "draws": 2
+  },
+  "periid_net_g3400.pt": {
+    "rating": 1629.8257592596267,
+    "games": 39,
+    "wins": 26,
+    "losses": 10,
+    "draws": 3
+  },
+  "periid_net_g3600.pt": {
+    "rating": 1714.489792968778,
+    "games": 41,
+    "wins": 32,
+    "losses": 6,
+    "draws": 3
+  },
+  "periid_net_g3800.pt": {
+    "rating": 1664.084176489722,
+    "games": 27,
+    "wins": 17,
+    "losses": 7,
+    "draws": 3
+  },
+  "periid_net_g4000.pt": {
+    "rating": 552.387034059099,
+    "games": 1086,
+    "wins": 655,
+    "losses": 370,
+    "draws": 61
+  },
+  "periid_net_g4200.pt": {
+    "rating": 1676.9309820162011,
+    "games": 31,
+    "wins": 24,
+    "losses": 4,
+    "draws": 3
+  },
+  "periid_net_g4400.pt": {
+    "rating": 1750.2086379889838,
+    "games": 24,
+    "wins": 20,
+    "losses": 0,
+    "draws": 4
+  },
+  "periid_net_g4600.pt": {
+    "rating": 1609.26839626492,
+    "games": 17,
+    "wins": 10,
+    "losses": 4,
+    "draws": 3
+  },
+  "periid_net_g4800.pt": {
+    "rating": 1543.2540778015916,
+    "games": 10,
+    "wins": 7,
+    "losses": 3,
+    "draws": 0
+  },
+  "periid_net_g5000.pt": {
+    "rating": 817.3198770819666,
+    "games": 744,
+    "wins": 277,
+    "losses": 436,
+    "draws": 31
+  },
+  "periid_net_g6000.pt": {
+    "rating": 1219.5649653612568,
+    "games": 900,
+    "wins": 395,
+    "losses": 470,
+    "draws": 35
+  },
+  "periid_net_g6600.pt": {
+    "rating": 1452.0,
+    "games": 200,
+    "wins": 87,
+    "losses": 87,
+    "draws": 26
+  },
+  "periid_net_g6800.pt": {
+    "rating": 1592.8443430786467,
+    "games": 300,
+    "wins": 202,
+    "losses": 59,
+    "draws": 39
+  },
+  "periid_net_g7000.pt": {
+    "rating": 1735.307317047735,
+    "games": 600,
+    "wins": 347,
+    "losses": 189,
+    "draws": 64
+  },
+  "periid_net_g7200.pt": {
+    "rating": 1727.7360827826863,
+    "games": 100,
+    "wins": 78,
+    "losses": 11,
+    "draws": 11
+  },
+  "periid_net_g8000.pt": {
+    "rating": 1527.5518305139578,
+    "games": 200,
+    "wins": 78,
+    "losses": 43,
+    "draws": 79
+  },
+  "periid_net_g9000.pt": {
+    "rating": 1520.717453902723,
+    "games": 200,
+    "wins": 41,
+    "losses": 37,
+    "draws": 122
+  },
+  "periid_net_g10000.pt": {
+    "rating": 1541.0397156437393,
+    "games": 200,
+    "wins": 43,
+    "losses": 21,
+    "draws": 136
+  },
+  "periid_net_g11000.pt": {
+    "rating": 1434.8052876822162,
+    "games": 220,
+    "wins": 20,
+    "losses": 59,
+    "draws": 141
+  },
+  "periid_net_g12000.pt": {
+    "rating": 1495.0552466625938,
+    "games": 150,
+    "wins": 51,
+    "losses": 20,
+    "draws": 79
+  },
+  "periid_net_g5600.pt": {
+    "rating": 1063.3758234151555,
+    "games": 200,
+    "wins": 99,
+    "losses": 95,
+    "draws": 6
+  },
+  "periid_net_g6400.pt": {
+    "rating": 1440.5096630737837,
+    "games": 200,
+    "wins": 86,
+    "losses": 103,
+    "draws": 11
+  },
+  "periid_net_g13000.pt": {
+    "rating": 1384.1955958707638,
+    "games": 70,
+    "wins": 15,
+    "losses": 30,
+    "draws": 25
+  },
+  "periid_net_g13800.pt": {
+    "rating": 1723.6447836328146,
+    "games": 20,
+    "wins": 20,
+    "losses": 0,
+    "draws": 0
+  },
+  "periid_net_g15000.pt": {
+    "rating": 1543.3954986094172,
+    "games": 20,
+    "wins": 10,
+    "losses": 0,
+    "draws": 10
+  },
+  "periid_net_g15600.pt": {
+    "rating": 1482.467538027912,
+    "games": 20,
+    "wins": 9,
+    "losses": 9,
+    "draws": 2
+  },
+  "periid_net_g15400.pt": {
+    "rating": 1517.532461972088,
+    "games": 20,
+    "wins": 9,
+    "losses": 9,
+    "draws": 2
+  },
+  "periid_net_g16800.pt": {
+    "rating": 1500.1832529488481,
+    "games": 300,
+    "wins": 73,
+    "losses": 77,
+    "draws": 150
+  },
+  "periid_net_g16000.pt": {
+    "rating": 1487.61682788159,
+    "games": 100,
+    "wins": 17,
+    "losses": 28,
+    "draws": 55
+  },
+  "periid_net_g17000.pt": {
+    "rating": 1557.1894035346895,
+    "games": 100,
+    "wins": 36,
+    "losses": 16,
+    "draws": 48
+  },
+  "periid_net_g17200.pt": {
+    "rating": 1455.0105156348725,
+    "games": 100,
+    "wins": 24,
+    "losses": 29,
+    "draws": 47
+  }
+}
